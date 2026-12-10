@@ -1,3 +1,2 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_hr_onboarding_user,hr.onboarding user,model_hr_onboarding,hr.group_hr_user,1,1,1,1
-access_hr_onboarding_task_user,hr.onboarding.task user,model_hr_onboarding_task,hr.group_hr_user,1,1,1,1
+access_hr_onboarding_step_user,hr.onboarding.step user,model_hr_onboarding_step,hr.group_hr_user,1,1,1,1

@@ -7,7 +7,7 @@ Custom Odoo 19 (Community) modules for a company ERP, built step by step.
 | Module | Description | Status |
 |---|---|---|
 | `company_hr` | Base HR customizations: extra employee fields (code, hire date) | Done |
-| `company_hr_onboarding` | Onboarding checklists for new employees | In progress |
+| `company_hr_onboarding` | Library of onboarding steps, applied automatically to new employees | Done |
 | Leave, recruitment, CRM, inventory, finance | Planned | |
 
 ## Requirements
